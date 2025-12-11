@@ -1,0 +1,59 @@
+.owl-carousel .item {
+  /* border: 1px solid black; */
+  background-color: #292b45;
+  border-radius: 5px;
+  font-size: 24px;
+  text-align: center;
+  margin-top: 20px;
+  padding: 5px;
+}
+
+.owl-next {
+  float: right;
+}
+.owl-prev {
+  float: left;
+}
+.owl-prev span {
+  font-size: 24px;
+  font-weight: bold;
+}
+.owl-next span {
+  font-size: 24px;
+  font-weight: bold;
+}
+#carouselExampleControls {
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.col-sm-4{
+  padding: 20px;
+}
+
+#salebanner{
+  background-color: rgb(0, 110, 188);
+}
+
+#slider1 {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: rgb(0, 0, 0);
+}
+
+#slider1 span{
+  color: rgb(0, 0, 0);
+}
+
+/* #nav1 {
+  position: fixed;
+  width: 100%;
+  overflow: hidden;
+
+} */
+
+#footer1 {
+  border:solid;
+}
+
